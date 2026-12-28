@@ -10,7 +10,7 @@
 
 ### Projects I’m working on:
 - 🎧 **[Music Agent](https://github.com/TsunWai-Wong/music-agent)** - Personal agent that finds songs and concerts, remembers your taste and checks its claims against search results
-- 🗺️ **[Gen UI](https://github.com/TsunWai-Wong/gen-ui)** - Canvas where you and an AI agent turn a story into a character relationship map, and each can edit the other's work
+- 🗺️ **[Character Map](https://github.com/TsunWai-Wong/character-map)** - Canvas where you and an AI agent turn a story into a character relationship map, and each can edit the other's work
 
 
 ### Tools
