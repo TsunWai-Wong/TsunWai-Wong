@@ -1,6 +1,6 @@
-# Hi there, I'm Sunny
+# Hi there, I'm Sunny ☀️
 
-[![Website](https://img.shields.io/badge/Website-24292F?style=for-the-badge)](https://github.com/TsunWai-Wong)
+[![Website](https://img.shields.io/badge/Website-0F766E?style=for-the-badge)](https://github.com/TsunWai-Wong)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/TsunWai-Wong)
 
 - 🚀 Freelance developer and Computational Linguistics student in Berlin, with a design thinking background.
